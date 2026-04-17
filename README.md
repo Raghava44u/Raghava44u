@@ -133,10 +133,10 @@ me.say_hi()
 ║  🏢  AI & ML Intern — CodeFlare Labs                      ║
 ║  📅  Nov 2025 – Feb 2026                                   ║
 ╠════════════════════════════════════════════════════════════╣
-║  ✅  Built real-world AI/ML applications                   ║
-║  ✅  Designed workflow automations using n8n               ║
-║  ✅  Worked on client-oriented, production-grade tasks     ║
-║  ✅  Gained hands-on corporate team experience             ║
+║    Built real-world AI/ML applications                   ║
+║    Designed workflow automations using n8n               ║
+║    Worked on client-oriented, production-grade tasks     ║
+║    Gained hands-on corporate team experience             ║
 ╚════════════════════════════════════════════════════════════╝
 ```
 
@@ -173,7 +173,7 @@ me.say_hi()
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
